@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Digital Time Capsule</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>A Memory Quiz for Meri Jaan ❤️</h1>
+        
+        <div id="introScreen">
+            <p class="instruction">
+                I've created a special questionnaire filled with some memories. 
+                Answer a few questions about us to unlock a message that I wrote with bahut sara pyaar.
+            </p>
+            <button id="startButton" onclick="startQuiz()">Enter Quiz</button>
+        </div>
+        <div id="quizContent" class="hidden"> 
+            <div id="quizContainer">
+                </div>
+
+            <button id="nextButton" onclick="nextQuestion()" disabled>Answer First</button>
+            <p id="feedback" class="feedback"></p>
+        </div>
+
+        <div id="resultContainer" class="hidden">
+            <h2>Message Unlocked!</h2> 
+            <p id="finalMessage" class="final-message"></p>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
